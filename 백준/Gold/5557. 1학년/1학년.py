@@ -15,7 +15,7 @@ dp[1][nums[1]] = 1
 
 for i in range(2,N):
     for s in range(21):
-        if dp[i-1][s] == 0: continue
+        # if dp[i-1][s] == 0: continue
         if s + nums[i] <= 20:
             dp[i][s+nums[i]] += dp[i-1][s]
         if s - nums[i] >= 0:
