@@ -35,10 +35,4 @@ for i, re in enumerate(rec):
         elif len(dic) < N:
             dic[re] = [i,1]
 
-answer = []
-for di in dic.keys():
-    answer.append(di)
-
-answer.sort()
-
-print(*answer)
+print(*sorted(dic))
