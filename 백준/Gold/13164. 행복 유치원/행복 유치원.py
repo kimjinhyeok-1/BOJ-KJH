@@ -8,10 +8,6 @@ diffs = []
 for i in range(N-1):
     diffs.append(students[i+1] - students[i])
 
-answer = max(students) - min(students)
-
 diffs.sort(reverse=True)
-len_diffs = len(diffs)
-x = sum(diffs[:K-1])
 
-print(answer - x)
+print(sum(diffs[K-1:]))
