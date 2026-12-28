@@ -6,7 +6,6 @@ input = sys.stdin.readline
 N = int(input())
 chu = list(map(int, input().split()))
 chu.sort()
-is_True = True
 S = 0
 
 for w in chu:
